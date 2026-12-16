@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["ai_step","block_speed_factor","can_glide","can_glide_using","cause_fall_damage","check_fall_damage","is_immobile","jump_from_ground","push_entities","random_teleport_ground_y","ridden_input","ridden_speed","server_ai_step"]};
